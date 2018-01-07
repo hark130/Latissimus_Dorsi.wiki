@@ -13,3 +13,6 @@
 4. Click the "base:" pull down menu and select "practice"
 5. Be a pal and leave a comment
 6. Click the green "Create pull request" button
+
+## Misc
+* Prune old local branches: ```git remote prune origin --dry-run```

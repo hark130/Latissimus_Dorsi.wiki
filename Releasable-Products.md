@@ -12,7 +12,7 @@ In pursuit of knowledge and experience, there are programs/utilities/scripts tha
 
 	print_PID_libraries.exe <PID>
 
-### DESCRIPTION
+### BRIEF DESCRIPTION
 
 print_PID_libraries.exe will resolve the symbolic links, if any, found in /proc/PID/map_files/ to determine what files <PID> has mapped into memory.
 

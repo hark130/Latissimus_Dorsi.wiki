@@ -20,12 +20,12 @@ print_PID_libraries.exe will resolve the symbolic links, if any, found in /proc/
 
 ### NAME
 
-```[redirect_bin_output](https://github.com/hark130/Latissimus_Dorsi/wiki/redirect_bin_output).exe - redirect the output of a binary into files```
+```redirect_bin_output.exe - redirect the output of a binary into files```
 
 ### SYNOPSIS
 
-```[redirect_bin_output](https://github.com/hark130/Latissimus_Dorsi/wiki/redirect_bin_output).exe <binary name> <arg1> <arg2> <argN>```
+```redirect_bin_output.exe <binary name> <arg1> <arg2> <argN>```
 
 ### BRIEF DESCRIPTION
 
-[redirect_bin_output](https://github.com/hark130/Latissimus_Dorsi/wiki/redirect_bin_output).exe will execute a binary with its given arguments and redirect that executable's stdout and stderr to dynamically named log files.
+redirect_bin_output.exe will execute a binary with its given arguments and redirect that executable's stdout and stderr to dynamically named log files.

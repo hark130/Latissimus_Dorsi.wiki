@@ -27,6 +27,12 @@ If you experience errors and wish to see more ERROR output, uncomment the "HARKL
 
 ### EXAMPLE
 
-```$ ./redirect_bin_output.exe ls -l ~/Documents```
+```$ ./redirect_bin_output.exe /bin/ls -l ~/Documents```
 
 /// ADD ACTUAL OUTPUT LATER ///
+
+### NOTES
+
+* You may need to include a relative or absolute path to the binary being "wrapped"
+* No support for ```sudo``` as of yet
+* Log files are created with permissions 664

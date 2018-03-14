@@ -10,7 +10,7 @@
 
 ### DESCRIPTION
 
-print_PID_libraries.exe will resolve the symbolic links, if any, found in /proc/<PID>/map_files/ to determine what files <PID> has mapped into memory.
+print_PID_libraries.exe will resolve the symbolic links, if any, found in /proc/PID/map_files/ to determine what files <PID> has mapped into memory.
 
 If you don't pass an argument to print_PID_libraries.exe, you'll know.  If you don't pass a number, you'll know.  If the PID you choose doesn't exist, you'll know.  If there are no files, you'll know.  If you don't have permissions to access a file, print_PID_libraries.exe will suggest you use 'sudo'.
 

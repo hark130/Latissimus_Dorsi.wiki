@@ -36,3 +36,7 @@ If you experience errors and wish to see more ERROR output, uncomment the "HARKL
 * You may need to include a relative or absolute path to the binary being "wrapped"
 * No support for ```sudo``` as of yet
 * Log files are created with permissions 664
+
+### BUGS
+
+* CLAMPS believes that there is a race condition to edit the output files if the same process is at the same exact time.  In the situation that both of these processes want to write to the same filename, they'll mix up output within the file itself.  Solution?  File lock or include the PID in the filename.

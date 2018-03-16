@@ -19,11 +19,13 @@ Two log files will be created during the execution of a binary: "output" and "er
 -or-
 ```YYYYMMDD-HHMMSS-wrapped_bin-errors.txt```
 
-If you experience errors and wish to see more ERROR output, uncomment the "HARKLE_DEBUG" MACRO in "./3-Internals/Harklerror.h", build with Make, and run it again.
+If you experience errors and wish to see more ERROR output, uncomment the "HARKLE_DEBUG" MACRO in "Latissimus_Dorsi/3-Internals/Harklerror.h", build with Make, and run it again.
 
 ### COMPILATION
 
-```make redirect_bin_output```
+1. ```git clone https://github.com/hark130/Latissimus_Dorsi.git```
+2. ```cd Latissimus_Dorsi```
+3. ```make redirect_bin_output```
 
 ### EXAMPLE
 

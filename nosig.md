@@ -26,15 +26,25 @@ If you experience errors and wish to see more ERROR output, uncomment the "HARKL
 
 **NOTE:** Waiting.exe is merely an infinite while-loop printing a '.' every second.
 
-```$ ./nosig.exe Waiting.exe``` 
+```$ ./nosig.exe Waiting.exe```
+
 ```Waiting..........^C....^Z.^Z.^C...^X..........```
+
 ```$ ps -ef | grep Waiting.exe ```
+
 ```joe       5294  4066  0 19:33 pts/5    00:00:00 Waiting.exe ```
+
 ```$ kill -2 5294```
+
 ```Waiting..........^C....^Z.^Z.^C...^X..................................```
+
 ```$ kill -9 5294```
-```Waiting..........^C....^Z.^Z.^C...^X.......................................[1]+  Killed [...] ./Waiting.exe
+
+```Waiting..........^C....^Z.^Z.^C...^X.......................................[1]+  Killed [...] ./Waiting.exe```
+
 ```Killed```
+
+```$ ```
 
 ### NOTES
 

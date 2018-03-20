@@ -24,15 +24,23 @@ If you experience errors and wish to see more ERROR output, uncomment the "HARKL
 
 ### EXAMPLE
 
-```$ ./nosig.exe ADD EXAMPLE UTILITY LATER```
+**NOTE:** Waiting.exe is merely an infinite while-loop printing a '.' every second.
 
-/// ADD ACTUAL OUTPUT LATER ///
+```$ ./nosig.exe Waiting.exe``` 
+```Waiting..........^C....^Z.^Z.^C...^X..........```
+```$ ps -ef | grep Waiting.exe ```
+```joe       5294  4066  0 19:33 pts/5    00:00:00 Waiting.exe ```
+```$ kill -2 5294```
+```Waiting..........^C....^Z.^Z.^C...^X..................................```
+```$ kill -9 5294```
+```Waiting..........^C....^Z.^Z.^C...^X.......................................[1]+  Killed [...] ./Waiting.exe
+```Killed```
 
 ### NOTES
 
 * This utility was inspired by [nohup](https://linux.die.net/man/1/nohup)
 * You may need to include a relative or absolute path to the binary being "wrapped"
-* No support for ```sudo``` as of yet (VERIFY THIS LATER)
+* Works with ```sudo ./nosig.exe ...```.  Resulting kill commands require ```sudo```.  The resulting processes, both ```sudo ./nosig.exe ...``` and ```./nosig.exe ...``` only respond to signals 9 and 19 as advertised.
 
 ### BUGS
 

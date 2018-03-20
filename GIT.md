@@ -16,3 +16,4 @@
 
 ## Misc
 * Prune old local branches: ```git remote prune origin --dry-run```
+* Delete a local branch: ```git branch -d the_local_branch```

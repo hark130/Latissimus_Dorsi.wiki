@@ -51,6 +51,7 @@ If you experience errors and wish to see more ERROR output, uncomment the "HARKL
 * This utility was inspired by [nohup](https://linux.die.net/man/1/nohup)
 * You may need to include a relative or absolute path to the binary being "wrapped"
 * Works with ```sudo ./nosig.exe ...```.  Resulting kill commands require ```sudo```.  The resulting processes, both ```sudo ./nosig.exe ...``` and ```./nosig.exe ...``` only respond to signals 9 and 19 as advertised.
+* Does not support other 'wrapping' commands like ```sudo```.  E.g., ```./nosig.exe sudo ./Waiting.exe``` will fail when nosig attempts to verify a binary named "sudo" exists.
 
 ### BUGS
 

@@ -10,7 +10,7 @@
 
 	nosig.exe utility [argument...]
 
-### DESCRIPTION
+### BRIEF DESCRIPTION
 
 nosig.exe will execute a utility with its given arguments and 'shield' that utility from all signals except SIGKILL and SIGSTOP (which can not be ignored).
 
